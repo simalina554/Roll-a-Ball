@@ -7,3 +7,5 @@
 :herb:Tech Stack: Unity, C#, Rigidbody physics, UI for score display
 
 :herb:Status: Completed as a learning project
+
+<img  height="300" alt="image" src="https://github.com/user-attachments/assets/47cfbd72-5fbb-4840-a25b-0da24cbfdc85" />
